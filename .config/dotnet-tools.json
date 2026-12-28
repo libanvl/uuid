@@ -3,13 +3,13 @@
   "isRoot": true,
   "tools": {
     "nbgv": {
-      "version": "3.9.50",
+      "version": "3.10.94",
       "commands": [
         "nbgv"
       ]
     },
     "docfx": {
-      "version": "2.78.4",
+      "version": "2.82.0",
       "commands": [
         "docfx"
       ]
